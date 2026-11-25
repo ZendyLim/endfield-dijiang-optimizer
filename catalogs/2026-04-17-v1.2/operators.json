@@ -5222,6 +5222,156 @@
           "notes": "Base Skills entered manually from in-game values because SKPORT had not published complete Base Skill tables. Icons reuse the matching Ember Base Skills."
         }
       ]
+    },
+    {
+      "id": "kay",
+      "name": "Kay",
+      "rarity": 6,
+      "className": "Vanguard",
+      "images": [
+        {
+          "id": "operator-kay-portrait",
+          "kind": "portrait",
+          "path": "assets/operators/kay.webp",
+          "attribution": "Portrait from perlica.moe CDN (https://cdn.perlica.moe/images/operators/portraits/kay.webp), retrieved 2026-11-25."
+        }
+      ],
+      "baseSkills": [
+        {
+          "id": "truly-wild-smithing",
+          "name": "Truly Wild Smithing",
+          "facilityKind": "manufacturing_cabin",
+          "ranks": [
+            {
+              "rank": 1,
+              "label": "beta",
+              "modifiers": [
+                {
+                  "metric": "production_efficiency",
+                  "appliesTo": "weapon_exp",
+                  "value": 20,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-kay",
+                  "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+                  "url": "https://endfield.wiki.gg/wiki/Kay",
+                  "retrievedOn": "2026-11-25",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "label": "gamma",
+              "modifiers": [
+                {
+                  "metric": "production_efficiency",
+                  "appliesTo": "weapon_exp",
+                  "value": 30,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-kay",
+                  "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+                  "url": "https://endfield.wiki.gg/wiki/Kay",
+                  "retrievedOn": "2026-11-25",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            }
+          ],
+          "sourceRefs": [
+            {
+              "id": "manual-kay",
+              "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+              "url": "https://endfield.wiki.gg/wiki/Kay",
+              "retrievedOn": "2026-11-25",
+              "confidence": "manual_override",
+              "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+            }
+          ],
+          "iconAssetId": "skill-perlica-protocol-redistribution-icon"
+        },
+        {
+          "id": "honey-waffle-break",
+          "name": "Honey Waffle Break",
+          "facilityKind": "manufacturing_cabin",
+          "ranks": [
+            {
+              "rank": 1,
+              "label": "beta",
+              "modifiers": [
+                {
+                  "metric": "mood_drop_reduction",
+                  "appliesTo": "all",
+                  "value": 14,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-kay",
+                  "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+                  "url": "https://endfield.wiki.gg/wiki/Kay",
+                  "retrievedOn": "2026-11-25",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "label": "gamma",
+              "modifiers": [
+                {
+                  "metric": "mood_drop_reduction",
+                  "appliesTo": "all",
+                  "value": 18,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-kay",
+                  "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+                  "url": "https://endfield.wiki.gg/wiki/Kay",
+                  "retrievedOn": "2026-11-25",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            }
+          ],
+          "sourceRefs": [
+            {
+              "id": "manual-kay",
+              "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+              "url": "https://endfield.wiki.gg/wiki/Kay",
+              "retrievedOn": "2026-11-25",
+              "confidence": "manual_override",
+              "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+            }
+          ],
+          "iconAssetId": "skill-pogranichnik-morale-boost-icon"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "id": "manual-kay",
+          "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+          "url": "https://endfield.wiki.gg/wiki/Kay",
+          "retrievedOn": "2026-11-25",
+          "confidence": "manual_override",
+          "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+        }
+      ]
     }
   ]
 }

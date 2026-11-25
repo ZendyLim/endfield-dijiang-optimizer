@@ -618,6 +618,12 @@
       "kind": "icon",
       "path": "assets/base-skills/zhuang-fangyi--viceroy-experience.png",
       "attribution": "Base Skill icon from Endfield Talos Wiki page (https://endfield.wiki.gg/wiki/Zhuang_Fangyi); source image https://endfield.wiki.gg/images/thumb/MFG-power_consume.png/25px-MFG-power_consume.png?baa6e0; retrieved 2026-04-18."
+    },
+    {
+      "id": "operator-kay-portrait",
+      "kind": "portrait",
+      "path": "assets/operators/kay.webp",
+      "attribution": "Portrait from perlica.moe CDN (https://cdn.perlica.moe/images/operators/portraits/kay.webp), retrieved 2026-11-25."
     }
   ]
 }

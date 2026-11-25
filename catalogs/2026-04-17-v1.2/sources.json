@@ -436,6 +436,14 @@
       "notes": "Base Skills entered manually from in-game values because SKPORT had not published complete Base Skill tables. Icons reuse the matching Ember Base Skills."
     },
     {
+      "id": "manual-kay",
+      "label": "Kay Base Skills (Endfield Talos Wiki, user-confirmed ranks)",
+      "url": "https://endfield.wiki.gg/wiki/Kay",
+      "retrievedOn": "2026-11-25",
+      "confidence": "manual_override",
+      "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+    },
+    {
       "id": "official-at-the-wake-of-spring-2026-04-17",
       "label": "Official At the Wake of Spring version update notes",
       "url": "https://endfield.gryphline.com/en-us/news/0751",
@@ -501,7 +509,7 @@
       "id": "wiki-akekuri",
       "label": "Endfield Talos Wiki Akekuri page",
       "url": "https://endfield.wiki.gg/wiki/Akekuri",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -509,7 +517,7 @@
       "id": "wiki-alesh",
       "label": "Endfield Talos Wiki Alesh page",
       "url": "https://endfield.wiki.gg/wiki/Alesh",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -517,7 +525,7 @@
       "id": "wiki-antal",
       "label": "Endfield Talos Wiki Antal page",
       "url": "https://endfield.wiki.gg/wiki/Antal",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -525,7 +533,7 @@
       "id": "wiki-arclight",
       "label": "Endfield Talos Wiki Arclight page",
       "url": "https://endfield.wiki.gg/wiki/Arclight",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -533,7 +541,7 @@
       "id": "wiki-ardelia",
       "label": "Endfield Talos Wiki Ardelia page",
       "url": "https://endfield.wiki.gg/wiki/Ardelia",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -541,7 +549,15 @@
       "id": "wiki-argent-flow",
       "label": "Endfield Talos Wiki Argent Flow page",
       "url": "https://endfield.wiki.gg/wiki/Argent_Flow",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
+      "confidence": "community",
+      "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
+    },
+    {
+      "id": "wiki-kay",
+      "label": "Endfield Talos Wiki Kay page",
+      "url": "https://endfield.wiki.gg/wiki/Kay",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -549,7 +565,7 @@
       "id": "wiki-avywenna",
       "label": "Endfield Talos Wiki Avywenna page",
       "url": "https://endfield.wiki.gg/wiki/Avywenna",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -557,7 +573,7 @@
       "id": "wiki-catcher",
       "label": "Endfield Talos Wiki Catcher page",
       "url": "https://endfield.wiki.gg/wiki/Catcher",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -565,7 +581,7 @@
       "id": "wiki-chen-qianyu",
       "label": "Endfield Talos Wiki Chen Qianyu page",
       "url": "https://endfield.wiki.gg/wiki/Chen_Qianyu",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -573,7 +589,7 @@
       "id": "wiki-da-pan",
       "label": "Endfield Talos Wiki Da Pan page",
       "url": "https://endfield.wiki.gg/wiki/Da_Pan",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -581,7 +597,7 @@
       "id": "wiki-ember",
       "label": "Endfield Talos Wiki Ember page",
       "url": "https://endfield.wiki.gg/wiki/Ember",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -589,7 +605,7 @@
       "id": "wiki-estella",
       "label": "Endfield Talos Wiki Estella page",
       "url": "https://endfield.wiki.gg/wiki/Estella",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -597,7 +613,7 @@
       "id": "wiki-fluorite",
       "label": "Endfield Talos Wiki Fluorite page",
       "url": "https://endfield.wiki.gg/wiki/Fluorite",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -605,7 +621,7 @@
       "id": "wiki-gilberta",
       "label": "Endfield Talos Wiki Gilberta page",
       "url": "https://endfield.wiki.gg/wiki/Gilberta",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -613,7 +629,7 @@
       "id": "wiki-laevatain",
       "label": "Endfield Talos Wiki Laevatain page",
       "url": "https://endfield.wiki.gg/wiki/Laevatain",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -621,7 +637,7 @@
       "id": "wiki-last-rite",
       "label": "Endfield Talos Wiki Last Rite page",
       "url": "https://endfield.wiki.gg/wiki/Last_Rite",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -629,7 +645,7 @@
       "id": "wiki-lifeng",
       "label": "Endfield Talos Wiki Lifeng page",
       "url": "https://endfield.wiki.gg/wiki/Lifeng",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -652,7 +668,7 @@
       "id": "wiki-perlica",
       "label": "Endfield Talos Wiki Perlica page",
       "url": "https://endfield.wiki.gg/wiki/Perlica",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -660,7 +676,7 @@
       "id": "wiki-pogranichnik",
       "label": "Endfield Talos Wiki Pogranichnik page",
       "url": "https://endfield.wiki.gg/wiki/Pogranichnik",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -668,7 +684,7 @@
       "id": "wiki-rossi",
       "label": "Endfield Talos Wiki Rossi page",
       "url": "https://endfield.wiki.gg/wiki/Rossi",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -676,7 +692,7 @@
       "id": "wiki-snowshine",
       "label": "Endfield Talos Wiki Snowshine page",
       "url": "https://endfield.wiki.gg/wiki/Snowshine",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -684,7 +700,7 @@
       "id": "wiki-tangtang",
       "label": "Endfield Talos Wiki Tangtang page",
       "url": "https://endfield.wiki.gg/wiki/Tangtang",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -692,7 +708,7 @@
       "id": "wiki-wulfgard",
       "label": "Endfield Talos Wiki Wulfgard page",
       "url": "https://endfield.wiki.gg/wiki/Wulfgard",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -700,7 +716,7 @@
       "id": "wiki-xaihi",
       "label": "Endfield Talos Wiki Xaihi page",
       "url": "https://endfield.wiki.gg/wiki/Xaihi",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -708,7 +724,7 @@
       "id": "wiki-yvonne",
       "label": "Endfield Talos Wiki Yvonne page",
       "url": "https://endfield.wiki.gg/wiki/Yvonne",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     },
@@ -716,7 +732,7 @@
       "id": "wiki-zhuang-fangyi",
       "label": "Endfield Talos Wiki Zhuang Fangyi page",
       "url": "https://endfield.wiki.gg/wiki/Zhuang_Fangyi",
-      "retrievedOn": "2026-11-07",
+      "retrievedOn": "2026-11-25",
       "confidence": "community",
       "notes": "Used for operator Promotion IV material requirements from raw wiki page source."
     }

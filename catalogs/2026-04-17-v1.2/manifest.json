@@ -17,12 +17,12 @@
     "assets": "assets.json"
   },
   "counts": {
-    "operators": 26,
+    "operators": 27,
     "facilities": 4,
     "recipes": 23,
-    "sources": 94,
+    "sources": 96,
     "gaps": 0,
-    "assets": 103
+    "assets": 104
   },
   "notes": [
     "This bundle covers the full released assignable operator roster for the 2026-04-17 v1.2 snapshot; Endministrator remains intentionally excluded. Zhuang Fangyi is included from [Thunder of Renewal], which became available after the [At the Wake of Spring] version release.",
