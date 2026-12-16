@@ -661,6 +661,28 @@ describe("App", () => {
     expect(growthCard).not.toHaveTextContent("||");
   });
 
+  it("maxes every operator from the roster Max all button", async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await screen.findByRole("img", { name: "Chen Qianyu portrait" });
+    await user.click(screen.getByRole("button", { name: "Max all" }));
+
+    const draft = JSON.parse(localStorage.getItem("endfield-dijiang-optimizer:draft") ?? "{}");
+    expect(draft.roster).toHaveLength(operators.operators.length);
+    for (const entry of draft.roster) {
+      const operator = operators.operators.find((candidate) => candidate.id === entry.operatorId)!;
+      expect(entry.owned).toBe(true);
+      expect(entry.level).toBe(90);
+      expect(entry.promotionTier).toBe(4);
+      expect(entry.baseSkillStates).toHaveLength(operator.baseSkills.length);
+      for (const state of entry.baseSkillStates) {
+        const skill = operator.baseSkills.find((candidate) => candidate.id === state.skillId)!;
+        expect(state.unlockedRank).toBe(skill.ranks.length);
+      }
+    }
+  });
+
   it("renders bundled operator portraits in the roster", async () => {
     render(<App />);
 

@@ -1657,6 +1657,29 @@ function App() {
     setScenario((current) => (current ? updater(current) : current));
   };
 
+  const maxOperators = (operatorIds: string[]) => {
+    const targetIds = new Set(operatorIds);
+    updateScenario((current) => ({
+      ...current,
+      roster: current.roster.map((entry) => {
+        if (!targetIds.has(entry.operatorId)) {
+          return entry;
+        }
+        const operator = catalog.operators.find((candidate) => candidate.id === entry.operatorId);
+        return {
+          ...entry,
+          owned: true,
+          level: clampOperatorLevel(90),
+          promotionTier: 4,
+          baseSkillStates: (operator?.baseSkills ?? []).map((skill) => ({
+            skillId: skill.id,
+            unlockedRank: Math.min(skill.ranks.length, 2) as 0 | 1 | 2,
+          })),
+        };
+      }),
+    }));
+  };
+
   const updateDemandProfile = (
     updater: (
       current: NonNullable<OptimizationScenario["options"]["demandProfile"]>,
@@ -2521,6 +2544,14 @@ function App() {
                       <option value="skill">Skill</option>
                     </select>
                   </label>
+                  <button
+                    type="button"
+                    className="secondary rosterMaxButton"
+                    disabled={filteredOperators.length === 0}
+                    onClick={() => maxOperators(filteredOperators.map(({ operator }) => operator.id))}
+                  >
+                    {filteredOperators.length === catalog.operators.length ? "Max all" : `Max shown (${filteredOperators.length})`}
+                  </button>
                 </div>
 
                 <div className="rosterStats">

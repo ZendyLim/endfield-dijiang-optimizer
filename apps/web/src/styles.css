@@ -1084,6 +1084,11 @@ button.secondary,
   align-items: start;
 }
 
+.rosterMaxButton {
+  align-self: end;
+  white-space: nowrap;
+}
+
 .rosterSearchField {
   min-width: 0;
 }
