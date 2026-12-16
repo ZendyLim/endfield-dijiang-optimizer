@@ -5372,6 +5372,156 @@
           "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
         }
       ]
+    },
+    {
+      "id": "mimino",
+      "name": "Mimino",
+      "rarity": 5,
+      "className": "Supporter",
+      "images": [
+        {
+          "id": "operator-mimino-portrait",
+          "kind": "portrait",
+          "path": "assets/operators/mimino.webp",
+          "attribution": "Portrait from perlica.moe CDN (https://cdn.perlica.moe/images/operators/portraits/mimino.webp), retrieved 2026-12-16."
+        }
+      ],
+      "baseSkills": [
+        {
+          "id": "glorious-is-the-laborer",
+          "name": "Glorious is the Laborer",
+          "facilityKind": "growth_chamber",
+          "ranks": [
+            {
+              "rank": 1,
+              "label": "alpha",
+              "modifiers": [
+                {
+                  "metric": "mood_drop_reduction",
+                  "appliesTo": "all",
+                  "value": 10,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-mimino",
+                  "label": "Mimino Base Skills (Endfield Talos Wiki)",
+                  "url": "https://endfield.wiki.gg/wiki/Mimino",
+                  "retrievedOn": "2026-12-16",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "label": "beta",
+              "modifiers": [
+                {
+                  "metric": "mood_drop_reduction",
+                  "appliesTo": "all",
+                  "value": 14,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-mimino",
+                  "label": "Mimino Base Skills (Endfield Talos Wiki)",
+                  "url": "https://endfield.wiki.gg/wiki/Mimino",
+                  "retrievedOn": "2026-12-16",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            }
+          ],
+          "sourceRefs": [
+            {
+              "id": "manual-mimino",
+              "label": "Mimino Base Skills (Endfield Talos Wiki)",
+              "url": "https://endfield.wiki.gg/wiki/Mimino",
+              "retrievedOn": "2026-12-16",
+              "confidence": "manual_override",
+              "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+            }
+          ],
+          "iconAssetId": "skill-antal-pun-isher-studies-icon"
+        },
+        {
+          "id": "victory-through-unity",
+          "name": "Victory Through Unity",
+          "facilityKind": "control_nexus",
+          "ranks": [
+            {
+              "rank": 1,
+              "label": "beta",
+              "modifiers": [
+                {
+                  "metric": "mood_regen",
+                  "appliesTo": "all",
+                  "value": 12,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-mimino",
+                  "label": "Mimino Base Skills (Endfield Talos Wiki)",
+                  "url": "https://endfield.wiki.gg/wiki/Mimino",
+                  "retrievedOn": "2026-12-16",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "label": "gamma",
+              "modifiers": [
+                {
+                  "metric": "mood_regen",
+                  "appliesTo": "all",
+                  "value": 16,
+                  "unit": "percent"
+                }
+              ],
+              "sourceRefs": [
+                {
+                  "id": "manual-mimino",
+                  "label": "Mimino Base Skills (Endfield Talos Wiki)",
+                  "url": "https://endfield.wiki.gg/wiki/Mimino",
+                  "retrievedOn": "2026-12-16",
+                  "confidence": "manual_override",
+                  "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+                }
+              ]
+            }
+          ],
+          "sourceRefs": [
+            {
+              "id": "manual-mimino",
+              "label": "Mimino Base Skills (Endfield Talos Wiki)",
+              "url": "https://endfield.wiki.gg/wiki/Mimino",
+              "retrievedOn": "2026-12-16",
+              "confidence": "manual_override",
+              "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+            }
+          ],
+          "iconAssetId": "skill-snowshine-happy-go-lucky-icon"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "id": "manual-mimino",
+          "label": "Mimino Base Skills (Endfield Talos Wiki)",
+          "url": "https://endfield.wiki.gg/wiki/Mimino",
+          "retrievedOn": "2026-12-16",
+          "confidence": "manual_override",
+          "notes": "Base Skills entered manually because SKPORT had not published complete Base Skill tables. Icons reuse matching existing Base Skills."
+        }
+      ]
     }
   ]
 }

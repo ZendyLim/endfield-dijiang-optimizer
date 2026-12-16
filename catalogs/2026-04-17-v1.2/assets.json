@@ -624,6 +624,12 @@
       "kind": "portrait",
       "path": "assets/operators/kay.webp",
       "attribution": "Portrait from perlica.moe CDN (https://cdn.perlica.moe/images/operators/portraits/kay.webp), retrieved 2026-11-25."
+    },
+    {
+      "id": "operator-mimino-portrait",
+      "kind": "portrait",
+      "path": "assets/operators/mimino.webp",
+      "attribution": "Portrait from perlica.moe CDN (https://cdn.perlica.moe/images/operators/portraits/mimino.webp), retrieved 2026-12-16."
     }
   ]
 }
